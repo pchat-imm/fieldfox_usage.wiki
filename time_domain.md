@@ -1,5 +1,10 @@
 ### Time gate (option 238) 
-from: https://www.youtube.com/watch?v=yKjisDVlTFY
+tutorial
+- https://www.youtube.com/watch?v=yKjisDVlTFY
+
+more info: https://titanict.com.au/wp-content/uploads/2022/02/Techniques-for-Time-Domain-Measurements.pdf
+
+
 
 | Button    | input1                	| input2                         	|
 |-----------|-----------------------	|-----------------------------------|
